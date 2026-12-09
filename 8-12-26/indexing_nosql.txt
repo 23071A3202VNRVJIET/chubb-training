@@ -1,4 +1,3 @@
-// 1. Switch to IndexDemoDB and bulk-insert 100,000 sample employee records
 use IndexDemoDB;
 
 let bulkEmployees = [];
@@ -18,28 +17,22 @@ for (let i = 1; i <= 100000; i++) {
   }
 }
 
-// 2. Check existing indexes (only the default _id index exists)
 db.employees.getIndexes();
 
-// 3. Run a standard find query without an index on email
 db.employees.find({
   email: "employee75000@example.com"
 });
 
-// 4. Inspect the full explain plan for the unindexed query
 db.employees.find({
   email: "employee75000@example.com"
 }).explain("executionStats");
 
-// 5. Inspect only executionStats (shows stage: 'COLLSCAN' and totalDocsExamined: 100000)
 db.employees.find({
   email: "employee75000@example.com"
 }).explain("executionStats").executionStats;
 
-// 6. Create an ascending index on the email field
 db.employees.createIndex({ email: 1 });
 
-// 7. Re-run executionStats after indexing (shows stage: 'FETCH' / IXSCAN and totalDocsExamined: 1)
 db.employees.find({
   email: "employee75000@example.com"
 }).explain("executionStats").executionStats;
