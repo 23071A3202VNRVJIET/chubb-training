@@ -1,0 +1,235 @@
+﻿@page "/"
+@using System.Globalization
+@using System.Text.RegularExpressions
+
+<PageTitle>Calculator</PageTitle>
+
+<div class="calculator-page" @onkeydown="HandleKeyDown" tabindex="0">
+    <main class="calculator" aria-label="Calculator">
+        <div class="display">
+            <div class="expression">@FormattedExpression</div>
+            <output class="result">@Result</output>
+        </div>
+
+        <div class="keys">
+            <button class="key key-function" @onclick="Clear" aria-label="Clear">AC</button>
+            <button class="key key-function" @onclick="DeleteLast" aria-label="Delete last character">&#9003;</button>
+            <button class="key key-function" @onclick="ApplyPercent" aria-label="Percent">%</button>
+            <button class="key key-operation" @onclick="@(() => AppendValue("/"))" aria-label="Divide">&divide;</button>
+
+            <button class="key" @onclick="@(() => AppendValue("7"))">7</button>
+            <button class="key" @onclick="@(() => AppendValue("8"))">8</button>
+            <button class="key" @onclick="@(() => AppendValue("9"))">9</button>
+            <button class="key key-operation" @onclick="@(() => AppendValue("*"))" aria-label="Multiply">&times;</button>
+
+            <button class="key" @onclick="@(() => AppendValue("4"))">4</button>
+            <button class="key" @onclick="@(() => AppendValue("5"))">5</button>
+            <button class="key" @onclick="@(() => AppendValue("6"))">6</button>
+            <button class="key key-operation" @onclick="@(() => AppendValue("-"))" aria-label="Subtract">&minus;</button>
+
+            <button class="key" @onclick="@(() => AppendValue("1"))">1</button>
+            <button class="key" @onclick="@(() => AppendValue("2"))">2</button>
+            <button class="key" @onclick="@(() => AppendValue("3"))">3</button>
+            <button class="key key-operation" @onclick="@(() => AppendValue("+"))" aria-label="Add">+</button>
+
+            <button class="key key-zero" @onclick="@(() => AppendValue("0"))">0</button>
+            <button class="key" @onclick="@(() => AppendValue("."))">.</button>
+            <button class="key key-equals" @onclick="Calculate" aria-label="Equals">=</button>
+        </div>
+    </main>
+</div>
+
+@code {
+    private string Expression { get; set; } = "";
+    private string Result { get; set; } = "0";
+    private bool JustCalculated { get; set; }
+
+    private string FormattedExpression => Expression
+        .Replace("*", " × ")
+        .Replace("/", " ÷ ")
+        .Replace("+", " + ")
+        .Replace("-", " − ");
+
+    private void AppendValue(string value)
+    {
+        if (JustCalculated && char.IsDigit(value[0]))
+        {
+            Expression = "";
+        }
+        JustCalculated = false;
+
+        if (value is "+" or "-" or "*" or "/")
+        {
+            if (string.IsNullOrEmpty(Expression))
+            {
+                return;
+            }
+
+            if (Expression[^1] is '+' or '-' or '*' or '/')
+            {
+                Expression = Expression[..^1] + value;
+            }
+            else
+            {
+                Expression += value;
+            }
+        }
+        else if (value == ".")
+        {
+            string currentNumber = Regex.Split(Expression, @"[+\-*/]").Last();
+            if (!currentNumber.Contains('.'))
+            {
+                Expression += string.IsNullOrEmpty(Expression) || Expression[^1] is '+' or '-' or '*' or '/' ? "0." : ".";
+            }
+        }
+        else
+        {
+            Expression += value;
+        }
+
+        if (string.IsNullOrEmpty(Expression))
+        {
+            Result = "0";
+        }
+    }
+
+    private void Clear()
+    {
+        Expression = "";
+        Result = "0";
+        JustCalculated = false;
+    }
+
+    private void DeleteLast()
+    {
+        if (JustCalculated)
+        {
+            Clear();
+            return;
+        }
+
+        if (Expression.Length > 0)
+        {
+            Expression = Expression[..^1];
+        }
+    }
+
+    private void ApplyPercent()
+    {
+        if (TryCalculateExpression(Expression, out decimal value))
+        {
+            Expression = (value / 100m).ToString(CultureInfo.InvariantCulture);
+            Result = Expression;
+            JustCalculated = true;
+        }
+        else
+        {
+            Result = "Error";
+        }
+    }
+
+    private void Calculate()
+    {
+        if (TryCalculateExpression(Expression.TrimEnd('+', '-', '*', '/'), out decimal result))
+        {
+            string resultText = result.ToString("0.############", CultureInfo.InvariantCulture);
+            Result = resultText;
+            Expression = resultText;
+            JustCalculated = true;
+        }
+        else
+        {
+            Result = "Error";
+            Expression = "";
+            JustCalculated = true;
+        }
+    }
+
+    private static bool TryCalculateExpression(string expression, out decimal result)
+    {
+        result = 0;
+        if (string.IsNullOrWhiteSpace(expression))
+        {
+            return false;
+        }
+
+        var tokens = Regex.Split(expression, @"(?=[+\-*/])|(?<=[+\-*/])")
+            .Where(token => !string.IsNullOrWhiteSpace(token))
+            .ToList();
+
+        if (tokens.Count == 0)
+        {
+            return false;
+        }
+
+        try
+        {
+            if (!decimal.TryParse(tokens[0], NumberStyles.Number, CultureInfo.InvariantCulture, out result))
+            {
+                return false;
+            }
+
+            for (int i = 1; i < tokens.Count - 1; i += 2)
+            {
+                char operation = tokens[i][0];
+                if (!decimal.TryParse(tokens[i + 1], NumberStyles.Number, CultureInfo.InvariantCulture, out decimal number))
+                {
+                    return false;
+                }
+
+                result = operation switch
+                {
+                    '+' => result + number,
+                    '-' => result - number,
+                    '*' => result * number,
+                    '/' => number == 0 ? throw new DivideByZeroException() : result / number,
+                    _ => throw new InvalidOperationException()
+                };
+            }
+            return true;
+        }
+        catch (DivideByZeroException)
+        {
+            result = 0;
+            return false;
+        }
+        catch (InvalidOperationException)
+        {
+            result = 0;
+            return false;
+        }
+        catch (OverflowException)
+        {
+            result = 0;
+            return false;
+        }
+    }
+
+    private void HandleKeyDown(KeyboardEventArgs args)
+    {
+        if (args.Key.Length == 1 && char.IsDigit(args.Key[0]))
+        {
+            AppendValue(args.Key);
+        }
+        else if (args.Key is "+" or "-" or "*" or "/" or ".")
+        {
+            AppendValue(args.Key);
+        }
+        else if (args.Key is "Enter" or "=")
+        {
+            Calculate();
+        }
+        else if (args.Key == "Backspace")
+        {
+            DeleteLast();
+        }
+        else if (args.Key == "Escape")
+        {
+            Clear();
+        }
+        else if (args.Key == "%")
+        {
+            ApplyPercent();
+        }
+    }
+}

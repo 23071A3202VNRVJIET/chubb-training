@@ -1,0 +1,17 @@
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\bin\Debug\net10.0\Calculator.exe
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\bin\Debug\net10.0\Calculator.deps.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\bin\Debug\net10.0\Calculator.runtimeconfig.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\bin\Debug\net10.0\Calculator.runtimeconfig.dev.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\bin\Debug\net10.0\Calculator.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\bin\Debug\net10.0\Calculator.pdb
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.AssemblyInfoInputs.cache
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.AssemblyInfo.cs
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.csproj.CoreCompileInputs.cache
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.sourcelink.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\refint\Calculator.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.pdb
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.genruntimeconfig.cache
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\ref\Calculator.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\Calculator\obj\Debug\net10.0\Calculator.csproj.Up2Date

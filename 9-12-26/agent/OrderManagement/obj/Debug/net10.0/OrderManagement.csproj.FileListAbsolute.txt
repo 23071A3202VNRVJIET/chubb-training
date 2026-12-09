@@ -1,0 +1,17 @@
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\bin\Debug\net10.0\OrderManagement.exe
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\bin\Debug\net10.0\OrderManagement.deps.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\bin\Debug\net10.0\OrderManagement.runtimeconfig.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\bin\Debug\net10.0\OrderManagement.runtimeconfig.dev.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\bin\Debug\net10.0\OrderManagement.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\bin\Debug\net10.0\OrderManagement.pdb
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.AssemblyInfoInputs.cache
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.AssemblyInfo.cs
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.csproj.CoreCompileInputs.cache
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.sourcelink.json
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\refint\OrderManagement.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.pdb
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderManagement.genruntimeconfig.cache
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\ref\OrderManagement.dll
+C:\Users\adepu\Desktop\CHUBB\chubb-training\OrderManagement\obj\Debug\net10.0\OrderMan.0917E44C.Up2Date
