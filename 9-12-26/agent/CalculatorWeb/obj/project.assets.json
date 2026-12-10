@@ -51,11 +51,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\adepu\\Desktop\\CHUBB\\chubb-training\\CalculatorWeb\\CalculatorWeb.csproj",
+      "projectUniqueName": "C:\\Users\\adepu\\Desktop\\CHUBB\\chubb-training\\9-12-26\\agent\\CalculatorWeb\\CalculatorWeb.csproj",
       "projectName": "CalculatorWeb",
-      "projectPath": "C:\\Users\\adepu\\Desktop\\CHUBB\\chubb-training\\CalculatorWeb\\CalculatorWeb.csproj",
+      "projectPath": "C:\\Users\\adepu\\Desktop\\CHUBB\\chubb-training\\9-12-26\\agent\\CalculatorWeb\\CalculatorWeb.csproj",
       "packagesPath": "C:\\Users\\adepu\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\adepu\\Desktop\\CHUBB\\chubb-training\\CalculatorWeb\\obj\\",
+      "outputPath": "C:\\Users\\adepu\\Desktop\\CHUBB\\chubb-training\\9-12-26\\agent\\CalculatorWeb\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"
