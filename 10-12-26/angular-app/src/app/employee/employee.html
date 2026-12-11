@@ -11,10 +11,52 @@
 
  -->
 
-<button [disabled]="isDisabled">
+<!-- <button [disabled]="isDisabled">
 Edit Employee
 </button>
 
 <a [href]="website" target="_blank" rel="noopener" >
 Angular Website
-</a>
+</a> -->
+
+
+
+<!-- interpolation
+<p>Current Salary: {{ salary }}</p>
+
+event-binding -->
+<!-- <button (click)="increaseSalary()">
+Increase Salary
+</button>
+
+<button (click)="decreaseSalary()">
+Decrease Salary
+</button>
+
+<button (click)="resetSalary()">
+Reset Salary
+</button> --> 
+
+
+<h2>Edit employee details</h2>
+<label>Employee Name:</label>
+
+<!-- 2-way binding-- ng model--(banana in a box) -->
+<input type="text" [(ngModel)]="employeeName" />
+
+<br><br>
+
+<label>Department:</label>
+<input type="text" [(ngModel)]="department" />
+
+<br><br>
+
+<label>Salary:</label>
+<input type="number" [(ngModel)]="salary" />
+
+<h3>Updated Employee Details</h3>
+
+<p>Name: {{ employeeName }}</p>
+<p>Department: {{ department }}</p>
+<p>Salary: {{ salary }}</p>
+<p>Annual Salary: {{ salary * 12 }}</p>
