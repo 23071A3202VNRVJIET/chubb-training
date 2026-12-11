@@ -1,11 +1,9 @@
 import { Component, signal } from '@angular/core';
-import { RouterOutlet } from '@angular/router';
-import {Employee} from './employee/employee';
-import { FormsModule } from '@angular/forms';
+// import { EmployeeList } from './employee-list/employee-list';
+import { ProductList } from './product-list/product-list';
 
 @Component({
-  //2-way data binding we need to import FormsModule in the component 
-  imports: [RouterOutlet, Employee, FormsModule],
+  imports: [ProductList],
   selector: 'app-root',
   styleUrl: './app.css',
   templateUrl: './app.html',

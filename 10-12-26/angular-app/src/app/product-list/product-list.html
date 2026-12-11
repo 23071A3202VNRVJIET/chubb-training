@@ -1,0 +1,86 @@
+<h2>Product List Management</h2>
+
+<!-- Requirement 6 & 8: Show/Hide and Clear All Buttons -->
+<button (click)="toggleProducts()">
+  {{ showProducts ? 'Hide Products' : 'Show Products' }}
+</button>
+
+<button (click)="clearAllProducts()">
+  Clear All Products
+</button>
+
+<hr />
+
+<!-- Requirement 6: @if for Show/Hide Products -->
+@if (showProducts) {
+  <table border="1">
+    <thead>
+      <tr>
+        <th>S.No</th>
+        <th>ID</th>
+        <th>Product</th>
+        <th>Price</th>
+        <th>Stock</th>
+        <th>Status</th>
+        <th>Action</th>
+      </tr>
+    </thead>
+    <tbody>
+      <!-- Requirement 1 & 2: @for with $index -->
+      @for (product of products; track product.id) {
+        <tr>
+          <td>{{ $index + 1 }}</td>
+          <td>{{ product.id }}</td>
+          <td>{{ product.name }}</td>
+          <td>{{ product.price }}</td>
+          <td>{{ product.stock }}</td>
+
+          <!-- Requirements 3, 4, 5: Stock Status -->
+          <td>
+            @if (product.stock > 5) {
+              In Stock
+            } @else if (product.stock >= 1 && product.stock <= 5) {
+              Low Stock
+            } @else {
+              Out of Stock
+            }
+          </td>
+
+          <!-- Requirement 7: Delete button for every product -->
+          <td>
+            <button (click)="deleteProduct(product.id)">Delete</button>
+          </td>
+        </tr>
+      } @empty {
+        <!-- Requirement 9: @empty message -->
+        <tr>
+          <td colspan="7">No products available</td>
+        </tr>
+      }
+    </tbody>
+  </table>
+}
+
+<hr />
+
+<!-- Requirement 10: @switch for Categories -->
+<h3>Category Information</h3>
+
+<button (click)="selectedCategory = 'Electronics'">Electronics</button>
+<button (click)="selectedCategory = 'Accessories'">Accessories</button>
+<button (click)="selectedCategory = 'Furniture'">Furniture</button>
+
+@switch (selectedCategory) {
+  @case ('Electronics') {
+    <p>Electronics: Laptops, smartphones, and monitors with standard warranty.</p>
+  }
+  @case ('Accessories') {
+    <p>Accessories: Keyboards, mice, and essential computer peripherals.</p>
+  }
+  @case ('Furniture') {
+    <p>Furniture: Ergonomic office desks and chairs for workspaces.</p>
+  }
+  @default {
+    <p>Select a category to view details.</p>
+  }
+}
