@@ -1,0 +1,16 @@
+<h2>Amazon Product Search Results</h2>
+
+<div class="product-list">
+  @for (p of products; track p.id) {
+    <div class="product-card">
+      <div class="prod-img">💻</div>
+      <div class="prod-details">
+        <h3>{{ p.name }}</h3>
+        <span class="rating">{{ p.rating }}</span>
+        <p class="price">₹{{ p.price }}</p>
+        <p class="shipping">Eligible for FREE Shipping</p>
+        <button class="add-btn">Add to Cart</button>
+      </div>
+    </div>
+  }
+</div>

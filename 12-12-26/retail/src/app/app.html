@@ -1,0 +1,18 @@
+<header class="navbar">
+  <div class="logo">Retail Website</div>
+  <nav class="nav-links">
+    <a routerLink="/" routerLinkActive="active" [routerLinkActiveOptions]="{exact: true}">Home</a>
+    <a routerLink="/products" routerLinkActive="active">Products</a>
+    <a routerLink="/about" routerLinkActive="active">About Us</a>
+    <a routerLink="/contact" routerLinkActive="active">Contact Us</a>
+  </nav>
+  <div class="search-box">
+    <input type="text" placeholder="Search products..." />
+    <button>Search</button>
+  </div>
+  <a routerLink="/cart" class="cart-btn">Cart</a>
+</header>
+
+<main class="container">
+  <router-outlet></router-outlet>
+</main>

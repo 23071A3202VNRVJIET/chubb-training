@@ -1,0 +1,49 @@
+.product-list {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.product-card {
+  display: flex;
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 16px;
+  gap: 20px;
+}
+
+.prod-img {
+  font-size: 3rem;
+  background: #f7f7f7;
+  padding: 20px;
+  border-radius: 4px;
+}
+
+.rating {
+  background: #f08804;
+  color: white;
+  padding: 2px 6px;
+  border-radius: 3px;
+  font-size: 0.85rem;
+}
+
+.price {
+  font-size: 1.25rem;
+  font-weight: bold;
+  color: #b12704;
+  margin: 6px 0;
+}
+
+.shipping {
+  font-size: 0.85rem;
+  color: #565959;
+}
+
+.add-btn {
+  background-color: #ffd814;
+  border: 1px solid #fcd200;
+  border-radius: 100px;
+  padding: 6px 16px;
+  cursor: pointer;
+}
