@@ -1,0 +1,24 @@
+.about-card {
+  background: white;
+  padding: 24px;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.08);
+}
+
+.grades-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 12px;
+}
+
+.grades-table th,
+.grades-table td {
+  padding: 10px 14px;
+  border-bottom: 1px solid #e0e0e0;
+  text-align: left;
+}
+
+.grades-table th {
+  background-color: #232f3e;
+  color: white;
+}

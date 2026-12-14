@@ -1,9 +1,14 @@
 import { Component } from '@angular/core';
 
 @Component({
-  imports: [],
   selector: 'app-cart',
-  styleUrl: './cart.css',
   templateUrl: './cart.html',
+  styleUrl: './cart.css',
 })
-export class Cart {}
+export class Cart {
+  orderPlaced = false;
+
+  placeOrder() {
+    this.orderPlaced = true;
+  }
+}

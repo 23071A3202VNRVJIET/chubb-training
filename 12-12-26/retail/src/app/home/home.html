@@ -3,6 +3,32 @@
   <p>Up to 50% Off on Electronics & Daily Essentials | Free Delivery</p>
 </div>
 
+<!-- Exercise 4: Day of the Week (@switch) -->
+<div class="day-card">
+  <h3>Check Weekly Delivery & Deal Schedule</h3>
+  <div class="day-buttons">
+    @for (d of daysList; track d) {
+      <button [class.active-day]="day === d" (click)="setDay(d)">{{ d }}</button>
+    }
+  </div>
+
+  <p class="day-output">
+    Selected Day:
+    <strong>
+      @switch (day) {
+        @case (1) { Monday }
+        @case (2) { Tuesday }
+        @case (3) { Wednesday }
+        @case (4) { Thursday }
+        @case (5) { Friday }
+        @case (6) { Saturday }
+        @case (7) { Sunday }
+        @default { Invalid Day }
+      }
+    </strong>
+  </p>
+</div>
+
 <h3>Explore Categories</h3>
 <div class="category-grid">
   <div class="cat-card">

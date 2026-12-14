@@ -1,1 +1,36 @@
-<p>about works!</p>
+<div class="about-card">
+  <h2>About Our Organization</h2>
+  <p>We provide electronics and essentials across India and train campus retail interns.</p>
+
+  <h3>Campus Retail Trainee Grades</h3>
+  <table class="grades-table">
+    <thead>
+      <tr>
+        <th>Name</th>
+        <th>Marks</th>
+        <th>Grade</th>
+      </tr>
+    </thead>
+    <tbody>
+      @for (student of students; track student.name) {
+        <tr>
+          <td>{{ student.name }}</td>
+          <td>{{ student.marks }}</td>
+          <td>
+            @if (student.marks >= 90) {
+              A+
+            } @else if (student.marks >= 75) {
+              A
+            } @else if (student.marks >= 60) {
+              B
+            } @else if (student.marks >= 35) {
+              C
+            } @else {
+              Fail
+            }
+          </td>
+        </tr>
+      }
+    </tbody>
+  </table>
+</div>

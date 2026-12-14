@@ -1,16 +1,41 @@
 <h2>Amazon Product Search Results</h2>
 
-<div class="product-list">
-  @for (p of products; track p.id) {
-    <div class="product-card">
-      <div class="prod-img">💻</div>
-      <div class="prod-details">
-        <h3>{{ p.name }}</h3>
-        <span class="rating">{{ p.rating }}</span>
-        <p class="price">₹{{ p.price }}</p>
-        <p class="shipping">Eligible for FREE Shipping</p>
-        <button class="add-btn">Add to Cart</button>
-      </div>
-    </div>
-  }
-</div>
+<table class="retail-table">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Product</th>
+      <th>Price</th>
+      <th>Stock</th>
+      <th>Status</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (p of products; track p.id) {
+      <tr>
+        <td>{{ p.id }}</td>
+        <td>{{ p.name }}</td>
+        <td>₹{{ p.price }}</td>
+        <td>{{ p.stock }}</td>
+        <td>
+          @if (p.stock > 5) {
+            <span class="in-stock">In Stock</span>
+          } @else if (p.stock >= 1 && p.stock <= 5) {
+            <span class="low-stock">Low Stock</span>
+          } @else {
+            <span class="out-stock">Out of Stock</span>
+          }
+        </td>
+        <td>
+          <button
+            class="add-btn"
+            [disabled]="p.stock === 0"
+            (click)="purchaseProduct(p.name)">
+            Purchase
+          </button>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

@@ -1,1 +1,21 @@
-<p>cart works!</p>
+<div class="cart-box">
+  <h2>Shopping Cart</h2>
+
+  @if (orderPlaced) {
+    <div class="order-success">
+      <h3>ORDER PLACED SUCCESSFULLY!</h3>
+      <p>Thank you for shopping with us. Your mock payment has been processed.</p>
+    </div>
+  } @else {
+    <div class="cart-item">
+      <span>Laptop (1x)</span>
+      <strong>₹55,000</strong>
+    </div>
+    <hr />
+    <div class="total">
+      <span>Total Amount:</span>
+      <strong>₹55,000</strong>
+    </div>
+    <button class="pay-btn" (click)="placeOrder()">Complete Mock Payment</button>
+  }
+</div>
