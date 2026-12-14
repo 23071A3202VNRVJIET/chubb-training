@@ -1,30 +1,78 @@
-<div class="contact-container">
-  <h2>Contact Us</h2>
-  <p>Have questions? Reach out to our organization.</p>
+<div class="contact-layout">
+  <!-- Existing Contact Form -->
+  <div class="contact-container">
+    <h2>Contact Us</h2>
+    <p>Have questions? Reach out to our organization.</p>
 
-  @if (submitted) {
-    <div class="success-message">
-      <h3>Thank you, {{ formData.name }}!</h3>
-      <p>We received your message and will respond to {{ formData.email }} shortly.</p>
+    @if (submitted) {
+      <div class="success-message">
+        <h3>Thank you, {{ formData.name }}!</h3>
+        <p>We received your message and will respond to {{ formData.email }} shortly.</p>
+      </div>
+    } @else {
+      <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)">
+        <div class="form-group">
+          <label>Full Name:</label>
+          <input type="text" name="name" [(ngModel)]="formData.name" required />
+        </div>
+
+        <div class="form-group">
+          <label>Email Address:</label>
+          <input type="email" name="email" [(ngModel)]="formData.email" required />
+        </div>
+
+        <div class="form-group">
+          <label>Message:</label>
+          <textarea name="message" [(ngModel)]="formData.message" required></textarea>
+        </div>
+
+        <button type="submit" class="primary-btn" [disabled]="!contactForm.valid">
+          Submit Details
+        </button>
+      </form>
+    }
+  </div>
+
+  <!-- Exercise 5: City Management (Serviceable Store Cities) -->
+  <div class="contact-container">
+    <h2>Serviceable Store Cities</h2>
+
+    <div class="city-actions">
+      <button type="button" class="primary-btn" (click)="toggleCities()">
+        {{ showCities ? 'Hide' : 'Show' }}
+      </button>
+      <button type="button" class="danger-btn" (click)="clearAllCities()">
+        Clear All
+      </button>
     </div>
-  } @else {
-    <form #contactForm="ngForm" (ngSubmit)="onSubmit(contactForm)">
-      <div class="form-group">
-        <label>Full Name:</label>
-        <input type="text" name="name" [(ngModel)]="formData.name" required #name="ngModel" />
-      </div>
 
-      <div class="form-group">
-        <label>Email Address:</label>
-        <input type="email" name="email" [(ngModel)]="formData.email" required #email="ngModel" />
-      </div>
-
-      <div class="form-group">
-        <label>Message:</label>
-        <textarea name="message" [(ngModel)]="formData.message" required #message="ngModel"></textarea>
-      </div>
-
-      <button type="submit" [disabled]="!contactForm.valid">Submit Details</button>
-    </form>
-  }
+    @if (showCities) {
+      <table class="city-table">
+        <thead>
+          <tr>
+            <th>S.No</th>
+            <th>City</th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody>
+          @for (city of cities; track $index) {
+            <tr>
+              <td>{{ $index + 1 }}</td>
+              <td>{{ city }}</td>
+              <td>
+                <button type="button" class="danger-btn" (click)="deleteCity($index)">
+                  Delete
+                </button>
+              </td>
+            </tr>
+          } @empty {
+            <tr>
+              <td colspan="3">No cities available</td>
+            </tr>
+          }
+        </tbody>
+      </table>
+    }
+  </div>
 </div>
