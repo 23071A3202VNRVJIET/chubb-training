@@ -1,0 +1,91 @@
+<main class="experience-page">
+  <section class="experience-panel" aria-labelledby="experience-title">
+    <header class="panel-heading">
+      <p class="eyebrow">CAREER PROFILE</p>
+      <h2 id="experience-title">Work Experience</h2>
+      <p>Keep your employment history and experience details together.</p>
+    </header>
+
+    <form class="experience-form" [formGroup]="experienceForm" (ngSubmit)="submitForm()">
+      <fieldset class="employee-details">
+        <legend>Employee details</legend>
+        <div class="field-grid">
+          <label>
+            Employee name
+            <input type="text" formControlName="employeeName" autocomplete="name">
+          </label>
+
+          <label>
+            Email address
+            <input type="email" formControlName="email" autocomplete="email">
+          </label>
+        </div>
+      </fieldset>
+
+      <div class="experience-list" formArrayName="experiences">
+        @for (experience of experiences.controls; track experience; let index = $index) {
+          <section class="experience-card" [formGroupName]="index">
+            <header class="experience-card-heading">
+              <h3>Role {{ index + 1 }}</h3>
+              <button
+                class="remove-button"
+                type="button"
+                [attr.aria-label]="'Remove role ' + (index + 1)"
+                (click)="removeExperience(index)">
+                Remove
+              </button>
+            </header>
+
+            <div class="field-grid">
+              <label>
+                Company
+                <input type="text" formControlName="companyName">
+              </label>
+
+              <label>
+                Job title
+                <input type="text" formControlName="designation">
+              </label>
+            </div>
+
+            <div class="field-grid numeric-fields">
+              <label>
+                Years in role
+                <input type="number" min="0" formControlName="years">
+              </label>
+
+              <label>
+                Previous salary
+                <input type="number" min="0" formControlName="previousSalary">
+              </label>
+            </div>
+          </section>
+        } @empty {
+          <p class="empty-state">No roles added yet. Add a role to begin.</p>
+        }
+      </div>
+
+      <button class="add-button" type="button" (click)="addExperience()">
+        + Add a role
+      </button>
+
+      <section class="summary" aria-label="Experience summary">
+        <div>
+          <span>Companies listed</span>
+          <strong>{{ totalCompanies }}</strong>
+        </div>
+        <div>
+          <span>Combined experience</span>
+          <strong>{{ totalExperience }} {{ totalExperience === 1 ? 'year' : 'years' }}</strong>
+        </div>
+      </section>
+
+      <button
+        class="submit-button"
+        type="submit"
+        [disabled]="experienceForm.invalid || experiences.length === 0">
+        Save experience
+      </button>
+    </form>
+  </section>
+</main>

@@ -1,0 +1,139 @@
+:host {
+  display: block;
+  color: #252a30;
+}
+
+.registration-page {
+  min-height: 100vh;
+  box-sizing: border-box;
+  padding: 2.5rem 1rem;
+  background: #e9edf0;
+}
+
+.registration-card {
+  max-width: 880px;
+  margin: 0 auto;
+  overflow: hidden;
+  border: 1px solid #d9dfe3;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 14px 36px rgb(27 37 46 / 12%);
+}
+
+.registration-header {
+  padding: 1.25rem 1.5rem;
+  color: #fff;
+  background: #b51f32;
+}
+
+.registration-header h1 {
+  margin: 0;
+  font-size: 1.35rem;
+  font-weight: 650;
+}
+
+form {
+  padding: 1.4rem 1.5rem 1rem;
+  background: #fbfcfd;
+}
+
+label {
+  display: block;
+  margin: 0.1rem 0 0.55rem;
+  color: #424a50;
+  font-size: 0.95rem;
+  font-weight: 550;
+}
+
+input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 2.8rem;
+  margin-bottom: 1rem;
+  padding: 0.65rem 1.1rem;
+  border: 1px solid #d0d6da;
+  border-radius: 999px;
+  color: #262c31;
+  background: #fff;
+  font: inherit;
+}
+
+input:focus {
+  border-color: #b51f32;
+  outline: 3px solid rgb(181 31 50 / 14%);
+}
+
+.field-error {
+  margin: -0.5rem 0 1rem;
+  color: #c33b49;
+  font-size: 0.92rem;
+}
+
+.password-error::before {
+  display: inline-grid;
+  width: 1rem;
+  height: 1rem;
+  margin-right: 0.4rem;
+  place-items: center;
+  border: 1.5px solid currentColor;
+  border-radius: 50%;
+  content: "×";
+  font-size: 0.8rem;
+  font-weight: 700;
+  vertical-align: -1px;
+}
+
+button {
+  width: 100%;
+  min-height: 2.8rem;
+  margin: 0.1rem 0 1.3rem;
+  border: 0;
+  border-radius: 999px;
+  color: #fff;
+  background: #b51f32;
+  font: inherit;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+button:disabled {
+  color: #858b90;
+  background: #e5e7e9;
+  cursor: not-allowed;
+}
+
+.success-message {
+  margin: -0.5rem 0 1rem;
+  color: #28714b;
+}
+
+.form-status {
+  display: flex;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid #e1e5e8;
+}
+
+.form-status strong {
+  text-transform: uppercase;
+}
+
+.form-status .invalid {
+  color: #c33b49;
+}
+
+.form-status .valid {
+  color: #28714b;
+}
+
+@media (max-width: 560px) {
+  .registration-page {
+    padding: 1rem 0.5rem;
+  }
+
+  .registration-header,
+  form {
+    padding-inline: 1rem;
+  }
+}
