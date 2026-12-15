@@ -1,0 +1,137 @@
+.wrapper {
+  max-width: 650px;
+  margin: 24px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fafafa;
+}
+
+h2 {
+  margin-top: 0;
+  color: #222;
+}
+
+.cart-box {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 20px;
+  text-align: center;
+  margin-bottom: 16px;
+}
+
+.cart-box h1 {
+  font-size: 2.5rem;
+  margin: 8px 0 16px;
+}
+
+.label {
+  color: #666;
+  margin: 0;
+  font-size: 0.9rem;
+}
+
+.btn-group {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+button {
+  padding: 8px 16px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+  background: white;
+  cursor: pointer;
+  font-weight: 600;
+}
+
+button:hover:not(:disabled) {
+  background: #f0f0f0;
+}
+
+button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+button.primary {
+  background: #2563eb;
+  color: white;
+  border-color: #2563eb;
+}
+
+button.primary:hover {
+  background: #1d4ed8;
+}
+
+.subscribers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 16px;
+  margin-bottom: 16px;
+}
+
+.sub-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  padding: 16px;
+  text-align: center;
+}
+
+.sub-card h3 {
+  margin: 0 0 6px;
+  font-size: 1rem;
+}
+
+.status {
+  font-size: 0.85rem;
+  color: #777;
+  margin: 0;
+}
+
+.status.active {
+  color: #16a34a;
+  font-weight: bold;
+}
+
+.value {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 10px 0;
+}
+
+.console-box {
+  background: #1e293b;
+  color: #e2e8f0;
+  border-radius: 6px;
+  padding: 14px 16px;
+  margin-bottom: 16px;
+  min-height: 80px;
+}
+
+.console-box h3 {
+  margin: 0 0 8px;
+  font-size: 0.9rem;
+  color: #94a3b8;
+}
+
+.log-line {
+  margin: 4px 0;
+  font-family: monospace;
+  font-size: 0.9rem;
+}
+
+.empty-log {
+  margin: 0;
+  color: #64748b;
+  font-size: 0.85rem;
+}
+
+.reset-btn {
+  width: 100%;
+  padding: 10px;
+}

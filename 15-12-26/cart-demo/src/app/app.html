@@ -1,0 +1,9 @@
+<button (click)="toggleCart()">Show / Hide Cart</button>
+
+<app-products></app-products>
+
+@if (showCart()) {
+
+<app-cart></app-cart>
+
+}
