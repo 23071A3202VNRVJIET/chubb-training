@@ -7,6 +7,7 @@ import { RouterOutlet } from '@angular/router';
 //import { EmpExperience } from './emp-experience/emp-experience';
 //import { AccountRegistration } from './account-reg/account-reg';
 import {RxjsDemo} from './rxjs/rxjs';
+//import {countdownTimer} from './countdown-timer/countdown-timer';
 
 @Component({
   imports: [RxjsDemo, RouterOutlet],

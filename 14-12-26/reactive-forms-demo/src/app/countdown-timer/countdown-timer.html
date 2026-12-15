@@ -1,0 +1,11 @@
+<p>countdown-timer works!</p>
+
+<h1>00:{{ counter() < 10 ? '0' + counter() : counter() }}</h1>
+
+<p>{{ status() }}</p>
+
+<button (click)="startCounter()">Start Timer</button>
+
+<button (click)="stopCounter()">Stop Timer</button>
+
+<button (click)="resetCounter()">Reset Timer</button>
