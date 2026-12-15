@@ -1,0 +1,109 @@
+.wrapper {
+  max-width: 620px;
+  margin: 24px auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+  border: 1px solid #e0e0e0;
+  border-radius: 10px;
+  background-color: #fafafa;
+}
+
+.scoreboard {
+  background-color: #143d22;
+  color: white;
+  text-align: center;
+  padding: 24px 16px;
+  border-radius: 8px;
+  margin-bottom: 16px;
+}
+
+.scoreboard h2 {
+  margin: 0;
+  font-size: 1.1rem;
+  font-weight: 600;
+}
+
+.scoreboard h1 {
+  font-size: 3rem;
+  margin: 12px 0 4px;
+}
+
+.subtitle {
+  margin: 0 0 16px;
+  font-size: 0.85rem;
+  color: #cbd5e1;
+}
+
+.run-buttons {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 12px;
+}
+
+.run-buttons button {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  border: 1px solid #4b775a;
+  background-color: #1c4e2d;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.run-buttons button:hover {
+  background-color: #26663c;
+}
+
+.reset-btn {
+  padding: 6px 16px;
+  border-radius: 999px;
+  border: 1px solid #4b775a;
+  background-color: #1c4e2d;
+  color: white;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.reset-btn:hover {
+  background-color: #26663c;
+}
+
+.subscribers-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.sub-card {
+  background: white;
+  border: 1px solid #e0e0e0;
+  border-radius: 8px;
+  padding: 18px;
+  text-align: center;
+}
+
+.sub-card h3 {
+  margin: 0;
+  font-size: 1rem;
+}
+
+.score-val {
+  font-size: 1.5rem;
+  font-weight: bold;
+  margin: 12px 0;
+}
+
+.sub-card button {
+  padding: 6px 18px;
+  border-radius: 999px;
+  border: 1px solid #ccc;
+  background: white;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.sub-card button:hover {
+  background: #f0f0f0;
+}
