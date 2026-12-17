@@ -1,0 +1,26 @@
+<h2>Available Insurance Policies</h2>
+
+<table border="1" cellpadding="10" style="width: 100%; border-collapse: collapse; background: white;">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Policy Name</th>
+      <th>Type</th>
+      <th>Annual Premium</th>
+      <th>Action</th>
+    </tr>
+  </thead>
+  <tbody>
+    @for (policy of policies; track policy.id) {
+      <tr>
+        <td>{{ policy.id }}</td>
+        <td>{{ policy.name }}</td>
+        <td>{{ policy.type }}</td>
+        <td>₹{{ policy.premium }}</td>
+        <td>
+          <a [routerLink]="['/policy-details', policy.id]">View Details</a>
+        </td>
+      </tr>
+    }
+  </tbody>
+</table>

@@ -1,0 +1,18 @@
+@if (policy()) {
+  <div class="card">
+    <h2>{{ policy().name }}</h2>
+    <p><strong>Policy ID:</strong> {{ policy().id }}</p>
+    <p><strong>Type:</strong> {{ policy().type }}</p>
+    <p><strong>Coverage Amount:</strong> {{ policy().coverage }}</p>
+    <p><strong>Annual Premium:</strong> ₹{{ policy().premium }}</p>
+    <p><strong>Details:</strong> {{ policy().description }}</p>
+    <br />
+    <a routerLink="/policies">← Back to Policies</a>
+  </div>
+} @else {
+  <div class="card">
+    <h2>Policy Not Found</h2>
+    <p>No policy exists with ID: {{ policyId() }}</p>
+    <a routerLink="/policies">← Back to Policies</a>
+  </div>
+}

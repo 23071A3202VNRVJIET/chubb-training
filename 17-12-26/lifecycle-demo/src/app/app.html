@@ -1,0 +1,163 @@
+<header class="navbar">
+  <div class="logo">Insurance Portal</div>
+  <nav class="nav-links">
+    <a routerLink="/home" routerLinkActive="active">Home</a>
+    <a routerLink="/policies" routerLinkActive="active">Policies</a>
+    <a routerLink="/about" routerLinkActive="active">About</a>
+  </nav>
+</header>
+
+<main class="container">
+  <router-outlet></router-outlet>
+</main>
+
+
+
+<!-- <h1>Content Projection Demo</h1>
+
+<div class="card-container">
+
+    <app-card>
+
+        <h2>Employee Details</h2>
+
+        <p>Name: Rahul Sharma</p>
+        <p>Department: IT</p>
+        <p>Salary: 50000</p>
+
+    </app-card>
+
+    <app-card>
+
+        <h2>Insurance Policy</h2>
+
+        <p>Policy ID: 1001</p>
+        <p>Policy Type: Health Insurance</p>
+
+        <button>View Policy</button>
+
+    </app-card>
+
+</div> -->
+
+
+<!-- <p>{{ 1000 | discount }}</p>                       <!--900 (uses default 10%)  -->
+<!-- <p>{{ 5000 | discount:20 }}</p>                    <!-- 4000  -->
+<!-- <p>{{ 2000 | discount:15 }}</p>                    <!-- 1700  -->
+<!-- <p>{{ 8000 | discount:25 | currency:'INR' }}</p>   <!-- ₹6,000.00  -->
+
+
+
+<!--
+ii)
+<p>{{ 500 | fileSize }}</p>          500 B 
+<p>{{ 1024 | fileSize }}</p>        1.00 KB
+<p>{{ 2048 | fileSize }}</p>         2.00 KB 
+<p>{{ 1048576 | fileSize }}</p>      1.00 MB 
+<p>{{ 1073741824 | fileSize }}</p>   1.00 GB 
+-->
+
+
+ <!-- i) 
+<p>{{ 95 | grade }}</p>   Excellent
+<p>{{ 85 | grade }}</p>   Very Good
+<p>{{ 68 | grade }}</p>   Good
+<p>{{ 45 | grade }}</p>   Average
+<p>{{ 30 | grade }}</p>   Poor
+<p>{{ 120 | grade }}</p>  Invalid Score
+<p>{{ -5 | grade }}</p>   Invalid Score -->
+
+
+
+
+<!-- <h2>Customer Information</h2>
+
+<p>Policy Number: {{ policyNumber | mask }}</p>
+
+<p>Account Number: {{ accountNumber | mask:4 }}</p>
+
+<p>Mobile Number:{{ mobileNumber | mask:3 }}</p> -->
+
+<!-- ------------------------------------------------- -->
+
+<!-- <h2>Angular Pipes Demonstration</h2>
+
+<p>Original Name: {{ name }}</p>
+
+<p>Uppercase: {{ name | uppercase }}</p>
+
+<p>Lowercase: {{ name | lowercase }}</p>
+
+<p>Titlecase: {{ name | titlecase }}</p>
+
+<p>Salary: {{ salary | currency:'INR' }}</p>
+
+<p>Joining Date: {{ joiningDate | date:'dd-MMM-yyyy' }}</p>
+
+<p>Performance: {{ performance | percent }}</p>
+
+<p>Rating: {{ rating | number:'1.2-2' }}</p>
+
+<p>Short Name: {{ name | slice:0:5 }}</p>
+
+<pre>{{ employee | json }}</pre> -->
+
+
+<!-- Uses the default 20px on hover
+<button appFont>Submit</button>-->
+
+ <!-- Or pass a custom font size --> 
+<!-- <button appFont="24px">Submit</button> -->
+
+<!-- Combined with your Highlight directive -->
+<!-- <button appHighlight="pink" appFont="22px">Submit</button> -->
+
+
+
+
+
+<!-- <h1>Custom Directive Demonstration</h1>
+
+<p appHighlight>
+    Highlight this paragraph
+</p>
+
+<p appHighlight="lightgreen">
+    Employee Details
+</p>
+
+<h2 appHighlight="lightblue">
+    Employee Management System
+</h2>
+
+<button appHighlight="orange">
+    Submit
+</button>
+
+<p>
+    Normal paragraph without directive
+</p> -->
+
+
+<!-- <h1>Lifecycle Hooks Demonstration</h1>
+
+<button (click)="showComponent()">
+    Create Component
+</button>
+
+<button (click)="increaseSalary()">
+    Increase Salary
+</button>
+
+<button (click)="hideComponent()">
+    Destroy Component
+</button>
+
+<hr>
+
+@if (showEmployee()) {
+
+    <app-employee [salary]="salary()">
+    </app-employee>
+
+} -->
