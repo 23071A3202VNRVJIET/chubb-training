@@ -1,0 +1,26 @@
+<h2>Login</h2>
+
+<form (ngSubmit)="login()">
+  <p>
+    <label for="username">Username: </label>
+    <input id="username" type="text" name="username" [(ngModel)]="username" required />
+  </p>
+
+  <p>
+    <label for="password">Password: </label>
+    <input id="password" type="password" name="password" [(ngModel)]="password" required />
+  </p>
+
+  <p>
+    <button type="submit">Login</button>
+  </p>
+</form>
+
+@if (errorMessage()) {
+  <p style="color: red;">{{ errorMessage() }}</p>
+}
+
+<p>
+  Demo username: emilys<br />
+  Demo password: emilyspass
+</p>
