@@ -1,0 +1,20 @@
+@if (ticket(); as t) {
+  <h3>Ticket #{{ t.id }}</h3>
+  <p>Issue: {{ t.issue }}</p>
+  <p>Department: {{ t.department }}</p>
+  <p>Priority: {{ t.priority }}</p>
+  <p>Status: <strong>{{ t.status }}</strong></p>
+
+  @if (t.status === 'Open') {
+    <p>
+      <button (click)="resolveTicket()">Resolve Ticket</button>
+    </p>
+  }
+
+  <p>
+    <a routerLink="/dashboard/tickets">Back to Tickets</a>
+  </p>
+} @else {
+  <h3>Ticket Not Found</h3>
+  <a routerLink="/dashboard/tickets">Back to Tickets</a>
+}
