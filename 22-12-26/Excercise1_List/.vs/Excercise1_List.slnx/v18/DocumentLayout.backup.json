@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|c:\\users\\adepu\\source\\repos\\excercise1_list\\excercise1_list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|solutionrelative:excercise1_list\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|c:\\users\\adepu\\source\\repos\\excercise1_list\\excercise1_list\\departmentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|solutionrelative:excercise1_list\\departmentmanager.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|c:\\users\\adepu\\source\\repos\\excercise1_list\\excercise1_list\\productprices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|solutionrelative:excercise1_list\\productprices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|c:\\users\\adepu\\source\\repos\\excercise1_list\\excercise1_list\\studentnames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{101B8A04-07D7-4F7E-8530-EA267A90123D}|Excercise1_List\\Excercise1_List.csproj|solutionrelative:excercise1_list\\studentnames.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "DepartmentManager.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\DepartmentManager.cs",
+              "RelativeDocumentMoniker": "Excercise1_List\\DepartmentManager.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\DepartmentManager.cs*",
+              "RelativeToolTip": "Excercise1_List\\DepartmentManager.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:18:44.144Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "ProductPrices.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\ProductPrices.cs",
+              "RelativeDocumentMoniker": "Excercise1_List\\ProductPrices.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\ProductPrices.cs*",
+              "RelativeToolTip": "Excercise1_List\\ProductPrices.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAD4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:18:09.41Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\Program.cs",
+              "RelativeDocumentMoniker": "Excercise1_List\\Program.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\Program.cs*",
+              "RelativeToolTip": "Excercise1_List\\Program.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:10:53.447Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StudentNames.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\StudentNames.cs",
+              "RelativeDocumentMoniker": "Excercise1_List\\StudentNames.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Excercise1_List\\Excercise1_List\\StudentNames.cs*",
+              "RelativeToolTip": "Excercise1_List\\StudentNames.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-22T13:12:02.879Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

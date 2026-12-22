@@ -1,0 +1,16 @@
+C:\Users\adepu\source\repos\Excercise\Excercise\bin\Debug\net10.0\Excercise.exe
+C:\Users\adepu\source\repos\Excercise\Excercise\bin\Debug\net10.0\Excercise.deps.json
+C:\Users\adepu\source\repos\Excercise\Excercise\bin\Debug\net10.0\Excercise.runtimeconfig.json
+C:\Users\adepu\source\repos\Excercise\Excercise\bin\Debug\net10.0\Excercise.runtimeconfig.dev.json
+C:\Users\adepu\source\repos\Excercise\Excercise\bin\Debug\net10.0\Excercise.dll
+C:\Users\adepu\source\repos\Excercise\Excercise\bin\Debug\net10.0\Excercise.pdb
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.AssemblyInfoInputs.cache
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.AssemblyInfo.cs
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.csproj.CoreCompileInputs.cache
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.dll
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\refint\Excercise.dll
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.pdb
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.genruntimeconfig.cache
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\ref\Excercise.dll
+C:\Users\adepu\source\repos\Excercise\Excercise\obj\Debug\net10.0\Excercise.csproj.Up2Date
