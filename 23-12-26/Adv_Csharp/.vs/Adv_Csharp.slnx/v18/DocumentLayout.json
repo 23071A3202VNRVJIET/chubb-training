@@ -1,0 +1,164 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\ticket.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\stringextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\temp.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\demo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\demo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|c:\\users\\adepu\\source\\repos\\adv_csharp\\adv_csharp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{DCF3DECF-62FD-4CA8-AA07-6BAFA8F2E623}|Adv_Csharp\\Adv_Csharp.csproj|solutionrelative:adv_csharp\\product.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 2,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Order.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\Order.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Order.cs",
+              "RelativeToolTip": "Adv_Csharp\\Order.cs",
+              "ViewState": "AgIAAEYAAAAAAAAAAAAwwAwAAAAJAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:23:53.805Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Ticket.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Ticket.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\Ticket.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Ticket.cs",
+              "RelativeToolTip": "Adv_Csharp\\Ticket.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:23:01.883Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Program.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\Program.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Program.cs",
+              "RelativeToolTip": "Adv_Csharp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:18:35.746Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "StringExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\StringExtensions.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\StringExtensions.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\StringExtensions.cs",
+              "RelativeToolTip": "Adv_Csharp\\StringExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:22:31.771Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Student.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\Student.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Student.cs",
+              "RelativeToolTip": "Adv_Csharp\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:22:00.275Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Temp.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Temp.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\Temp.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Temp.cs",
+              "RelativeToolTip": "Adv_Csharp\\Temp.cs",
+              "ViewState": "AgIAAD8AAAAAAAAAAAAAAAIAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:21:29.849Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Demo.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Demo.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\Demo.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Demo.cs",
+              "RelativeToolTip": "Adv_Csharp\\Demo.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAswAQAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:20:54.555Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "Product.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Product.cs",
+              "RelativeDocumentMoniker": "Adv_Csharp\\Product.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Adv_Csharp\\Adv_Csharp\\Product.cs",
+              "RelativeToolTip": "Adv_Csharp\\Product.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAAVAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-23T16:20:08.288Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
