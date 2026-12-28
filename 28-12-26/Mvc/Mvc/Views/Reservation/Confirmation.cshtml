@@ -1,0 +1,15 @@
+﻿@{
+    ViewData["Title"] = "Reservation Confirmation";
+}
+
+<h2>Reservation Confirmation</h2>
+
+<div class="mb-3">
+    <p><strong>TempData (Peek - stays on refresh):</strong> @ViewBag.PeekedMessage</p>
+    <p><strong>ViewData["HotelName"]:</strong> @(ViewData["HotelName"] ?? "Lost after redirect")</p>
+    <p><strong>ViewBag.RoomType:</strong> @(ViewBag.RoomType ?? "Lost after redirect")</p>
+</div>
+
+<a asp-controller="Reservation" asp-action="Book" class="btn btn-primary">
+    Book Again
+</a>

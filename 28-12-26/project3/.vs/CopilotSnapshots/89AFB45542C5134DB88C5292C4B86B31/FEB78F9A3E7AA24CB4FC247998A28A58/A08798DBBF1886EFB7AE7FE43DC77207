@@ -1,0 +1,6 @@
+﻿using Microsoft.EntityFrameworkCore;
+
+public class project3Context(DbContextOptions<project3Context> options) : DbContext(options)
+{
+    public DbSet<project3.Models.Employee> Employee { get; set; } = default!;
+}

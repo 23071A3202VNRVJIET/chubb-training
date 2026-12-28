@@ -1,0 +1,362 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\adepu\\source\\repos\\Mvc\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\employee\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\employee\\register.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\controllers\\employeecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\models\\employee.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\vehicle\\premium.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\vehicle\\premium.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\vehicle\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\controllers\\vehiclecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\models\\vehicle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\reservation\\confirmation.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\controllers\\reservationcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\movie\\recommendations.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\movie\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\controllers\\moviecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\student\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\models\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\controllers\\studentcontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\student\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|c:\\users\\adepu\\source\\repos\\mvc\\mvc\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{2A8664D9-73FA-4180-8FE3-9177DA4883C6}|Mvc\\Mvc.csproj|solutionrelative:mvc\\views\\student\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Employee\\Details.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Employee\\Details.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Employee\\Details.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Employee\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACUAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:40:31.521Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAABAAAAAAAAAAAAAYwCcAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:25:11.855Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Register.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Employee\\Register.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Employee\\Register.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Employee\\Register.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Employee\\Register.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:40:11.098Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "EmployeeController.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\EmployeeController.cs",
+              "RelativeDocumentMoniker": "Mvc\\Controllers\\EmployeeController.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\EmployeeController.cs",
+              "RelativeToolTip": "Mvc\\Controllers\\EmployeeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABkAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:39:36.899Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Employee.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Models\\Employee.cs",
+              "RelativeDocumentMoniker": "Mvc\\Models\\Employee.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Models\\Employee.cs",
+              "RelativeToolTip": "Mvc\\Models\\Employee.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:39:09.403Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Premium.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Vehicle\\Premium.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Vehicle\\Premium.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Vehicle\\Premium.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Vehicle\\Premium.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:38:17.18Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Vehicle\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Vehicle\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Vehicle\\Index.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Vehicle\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:37:57.397Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "VehicleController.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\VehicleController.cs",
+              "RelativeDocumentMoniker": "Mvc\\Controllers\\VehicleController.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\VehicleController.cs",
+              "RelativeToolTip": "Mvc\\Controllers\\VehicleController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB4AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:37:27.551Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "Vehicle.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Models\\Vehicle.cs",
+              "RelativeDocumentMoniker": "Mvc\\Models\\Vehicle.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Models\\Vehicle.cs",
+              "RelativeToolTip": "Mvc\\Models\\Vehicle.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:36:59.541Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Confirmation.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Reservation\\Confirmation.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Reservation\\Confirmation.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Reservation\\Confirmation.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:36:15.846Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ReservationController.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\ReservationController.cs",
+              "RelativeDocumentMoniker": "Mvc\\Controllers\\ReservationController.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\ReservationController.cs",
+              "RelativeToolTip": "Mvc\\Controllers\\ReservationController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:34:40.125Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "Recommendations.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Movie\\Recommendations.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Movie\\Recommendations.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Movie\\Recommendations.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:32:23.497Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Movie\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Movie\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Movie\\Index.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Movie\\Index.cshtml",
+              "ViewState": "AgIAACMAAAAAAAAAAAAAACMAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:31:52.847Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "MovieController.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\MovieController.cs",
+              "RelativeDocumentMoniker": "Mvc\\Controllers\\MovieController.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\MovieController.cs",
+              "RelativeToolTip": "Mvc\\Controllers\\MovieController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:31:03.408Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Student\\Index.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Student\\Index.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Student\\Index.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Student\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAAEAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:28:21.954Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Student\\Create.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Student\\Create.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Student\\Create.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Student\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABgAAAAHAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:20:05.5Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Student.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Models\\Student.cs",
+              "RelativeDocumentMoniker": "Mvc\\Models\\Student.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Models\\Student.cs",
+              "RelativeToolTip": "Mvc\\Models\\Student.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:15:47.421Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StudentController.cs",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\StudentController.cs",
+              "RelativeDocumentMoniker": "Mvc\\Controllers\\StudentController.cs",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Controllers\\StudentController.cs",
+              "RelativeToolTip": "Mvc\\Controllers\\StudentController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABoAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-28T05:14:28.873Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Student\\Details.cshtml",
+              "RelativeDocumentMoniker": "Mvc\\Views\\Student\\Details.cshtml",
+              "ToolTip": "C:\\Users\\adepu\\source\\repos\\Mvc\\Mvc\\Views\\Student\\Details.cshtml",
+              "RelativeToolTip": "Mvc\\Views\\Student\\Details.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2026-12-28T05:18:46.166Z",
+              "EditorCaption": "",
+              "OwnerCaption": "%2"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+﻿@{
+    ViewData["Title"] = "Movie Recommendations";
+}
+
+<h2>Recommended Movies</h2>
+
+<ul class="list-group w-50 mb-3">
+    @foreach (var movie in ViewBag.Movies)
+    {
+        <li class="list-group-item">@movie</li>
+    }
+</ul>
+
+<a asp-controller="Movie" asp-action="Index" class="btn btn-secondary">
+    Back to Movie Info
+</a>

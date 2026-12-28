@@ -1,0 +1,36 @@
+﻿@{
+    ViewData["Title"] = "Movie Details";
+}
+
+<h2>Movie Information</h2>
+
+<table class="table table-bordered w-50">
+    <tr>
+        <th>Movie Name</th>
+        <td>@ViewData["MovieName"]</td>
+    </tr>
+    <tr>
+        <th>Director</th>
+        <td>@ViewData["Director"]</td>
+    </tr>
+    <tr>
+        <th>Genre</th>
+        <td>@ViewData["Genre"]</td>
+    </tr>
+    <tr>
+        <th>Duration</th>
+        <td>@ViewData["Duration"]</td>
+    </tr>
+    <tr>
+        <th>Release Year (via ViewData)</th>
+        <td>@ViewData["ReleaseYear"]</td>
+    </tr>
+    <tr>
+        <th>Release Year (via ViewBag)</th>
+        <td>@ViewBag.ReleaseYear</td>
+    </tr>
+</table>
+
+<a asp-controller="Movie" asp-action="Recommendations" class="btn btn-primary">
+    View Recommendations
+</a>

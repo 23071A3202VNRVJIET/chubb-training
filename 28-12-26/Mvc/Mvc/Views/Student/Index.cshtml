@@ -1,0 +1,10 @@
+﻿@model Mvc.Models.Student
+
+<h2>Student Details</h2>
+
+<p><strong>Id:</strong> @Model.Id</p>
+<p><strong>Name:</strong> @Model.Name</p>
+<p><strong>Course:</strong> @Model.Course</p>
+<p><strong>Marks:</strong> @Model.Marks</p>
+
+<a asp-controller="Student" asp-action="Create">Create New Student</a>
