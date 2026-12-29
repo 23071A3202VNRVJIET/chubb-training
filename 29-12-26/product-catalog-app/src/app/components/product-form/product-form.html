@@ -1,0 +1,45 @@
+<h2>{{ productId() ? 'Edit Product' : 'Add Product' }}</h2>
+
+@if (errorMessage()) {
+  <p style="color: red;">{{ errorMessage() }}</p>
+}
+
+<form [formGroup]="form" (ngSubmit)="onSubmit()" style="display: grid; gap: 10px; max-width: 400px;">
+  <label>
+    Title *
+    <input type="text" formControlName="title" />
+  </label>
+  @if (form.controls.title.touched && form.controls.title.invalid) {
+    <small style="color: red;">Title is required.</small>
+  }
+
+  <label>
+    Description
+    <textarea formControlName="description"></textarea>
+  </label>
+
+  <label>
+    Category *
+    <input type="text" formControlName="category" />
+  </label>
+
+  <label>
+    Price *
+    <input type="number" step="0.01" formControlName="price" />
+  </label>
+
+  <label>
+    Stock *
+    <input type="number" formControlName="stock" />
+  </label>
+
+  <label>
+    Thumbnail URL *
+    <input type="url" formControlName="thumbnail" />
+  </label>
+
+  <div style="display: flex; gap: 10px;">
+    <button type="submit">{{ productId() ? 'Update' : 'Create' }}</button>
+    <a routerLink="/products">Cancel</a>
+  </div>
+</form>
